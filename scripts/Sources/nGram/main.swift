@@ -54,7 +54,7 @@ func runNGram(N: Int) {
             parser.delegate = parserDelegate
             parser.parse()
         }
-        var text = parserDelegate.text
+        var text = parserDelegate.text.precomposedStringWithCanonicalMapping
         
         // replace all punctuation, digits and tabs with new lines, replace consecutive new lines with a single new line
         text = text.replacingOccurrences(of: "[\\p{Lu}\\p{Ll}\\p{Lt}\\p{Lm}\\p{N}\\p{P}\\p{S}\\p{Zl}\\p{Zp}\\p{Cc}]", with: "\n", options: .regularExpression)

@@ -10,8 +10,8 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "preProcessor",
-            dependencies: ["Naqqash"]
+            name: "normalize",
+            dependencies: []
         ),
         .target(
             name: "wordFrequency",

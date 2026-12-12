@@ -13,5 +13,5 @@ jobs:
       # Check out the repo
       - uses: actions/checkout@v2
 
-      - name: Build Swift package & Run the preProcessor
-        run: cd scripts && swift build && swift run preProcessor
+      - name: Build Swift package & check the text encoding
+        run: cd scripts && swift build && swift run normalize --check
