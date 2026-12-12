@@ -44,7 +44,7 @@ Notes on how we have formatted this metadata:
 
 - All text has been converted from a variety of original formats into text files using Unicode code points in `utf-8` encoding and `LF` line endings.
 - All text is in Unicode Normalization Form C (NFC), so letters such as آ, ئ and ؤ are single code points. NFC matches most other text on the web, and it means that removing combining marks does not break these letters apart. If your analysis needs the base letters and marks separately, apply NFD when you read the text. `swift run normalize --check`, run from the `scripts` directory, verifies the encoding and runs on every push to `master`.
-- Until December 2026 this document said the corpus used NFD. In practice it held a mix of composed and decomposed characters. Use an earlier revision to reproduce results based on that text.
+- Note that until December 2026 this document said the corpus used NFD. In practice it held a mix of composed and decomposed characters. 
 
 ## Textual modifications
 
