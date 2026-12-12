@@ -54,7 +54,7 @@ func runNGram(N: Int) {
             parser.delegate = parserDelegate
             parser.parse()
         }
-        var text = parserDelegate.text.precomposedStringWithCanonicalMapping
+        var text = parserDelegate.text
         
         // replace all punctuation, digits and tabs with new lines, replace consecutive new lines with a single new line
         text = text.replacingOccurrences(of: "[\\p{Lu}\\p{Ll}\\p{Lt}\\p{Lm}\\p{N}\\p{P}\\p{S}\\p{Zl}\\p{Zp}\\p{Cc}]", with: "\n", options: .regularExpression)
@@ -65,11 +65,10 @@ func runNGram(N: Int) {
         var word = ""
         var words: [String] = []
         for char in text {
-            var c = char
+            let c = char
             
             // add to word if letter
             if Naqqash.isLetter(c) {
-                if Naqqash.isDecomposable(c) { c = Naqqash.decompose(c) }
                 word += String(c)
             }
             

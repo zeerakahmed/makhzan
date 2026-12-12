@@ -50,7 +50,7 @@ for file in files {
         parser.delegate = parserDelegate
         parser.parse()
     }
-    var text = parserDelegate.text.precomposedStringWithCanonicalMapping
+    var text = parserDelegate.text
     
     // remove punctuation, numbers, extraneous whitespace and non-essential diacritics
     text = text.replacingOccurrences(of: "[\\p{Lu}\\p{Ll}\\p{Lt}\\p{Lm}\\p{N}\\p{P}\\p{S}\\p{Z}\\p{Cc}\\p{Cf}]", with: " ", options: .regularExpression)

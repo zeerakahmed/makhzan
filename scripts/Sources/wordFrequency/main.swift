@@ -51,7 +51,7 @@ for (index, file) in files.enumerated() {
         parser.delegate = parserDelegate
         parser.parse()
     }
-    var text = parserDelegate.text.precomposedStringWithCanonicalMapping
+    var text = parserDelegate.text
     
     // remove punctuation, numbers, extraneous whitespace and non-essential diacritics
     text = text.replacingOccurrences(of: "[\\p{Lu}\\p{Ll}\\p{Lt}\\p{Lm}\\p{N}\\p{P}\\p{S}\\p{Z}\\p{Cc}]", with: " ", options: .regularExpression)
@@ -60,11 +60,10 @@ for (index, file) in files.enumerated() {
     // go through each character
     var word = ""
     for char in text {
-        var c = char
+        let c = char
         
         // add to word if letter
         if Naqqash.isLetter(c) {
-            if Naqqash.isDecomposable(c) { c = Naqqash.decompose(c) }
             word += String(c)
         }
         
