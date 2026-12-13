@@ -18,9 +18,9 @@ Details of how text has been reviewed and transformed from each source is listed
 
 Source text is received from each publication in different formats. As a result, we create a unique transformation process for each publication with a common desired output in mind. Details of how text was reviewed and transformed from each source is listed below.
 
-For all text we look for common spacing issues, such as: the use of spaces before and after punctuation, multiple spaces in a row, and diacritics applied to space characters instead of the characters prior.
+For all text we look for common spacing issues, such as: the use of spaces before and after punctuation, multiple spaces in a row, and diacritics applied to space characters instead of the characters prior. 
 
-After text is added to Maḵẖzan, we continue to improve by analyzing for word breaking errors.
+After text is added to Maḵẖzan, we continue to improve through regular error checks. This includes the fixing of word breaking errors for example. We have also used LLMs to identify untagged Arabic text, which we then shortlisted to cases where it wasn't a commonly used phrase in Urdu (such as honorifics), and then further shortlisted by how often diacritics were used in the Arabic text (assuming that more diacritics meant it should not be considered Urdu text).
 
 ### _Bunyad_
 
