@@ -8,8 +8,6 @@
 			<copyright-holder>Unicode, Inc.</copyright-holder>
 			<license-link>https://www.unicode.org/license.html</license-link>
 		</publication>
-		<num-words>12410</num-words>
-		<contains-non-urdu-languages>No</contains-non-urdu-languages>
 		<notes>This is a modified version of the original document, retaining only data with Urdu words</notes>
 	</meta>
 	<body>

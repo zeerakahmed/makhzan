@@ -12,8 +12,6 @@
 			<link>http://ibcurdu.com/news/13988/</link>
 			<copyright-holder>آئی بی سی اردو</copyright-holder>
 		</publication>
-		<num-words>2009</num-words>
-		<contains-non-urdu-languages>No</contains-non-urdu-languages>
 		<notes>What is demarcated as blockquotes in this markup seems to be paragraphs arbitrarily highlighted to get blockquote formatting (to provide prominence in the published draft). Perhaps these should turn into paragraphs (where some paragraph breaks will be removed). Potentially this applies to all IBC Urdu blockquotes.</notes>
 	</meta>
 	<body>
