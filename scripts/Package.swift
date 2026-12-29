@@ -38,10 +38,6 @@ let package = Package(
             dependencies: ["Naqqash"]
         ),
         .target(
-            name: "characterPairFrequency",
-            dependencies: ["Naqqash"]
-        ),
-        .target(
             name: "urls",
             dependencies: ["Naqqash"]
         ),
