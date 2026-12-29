@@ -21,7 +21,6 @@ To build the scripts on your machine, `cd` to `/scripts` and then run `swift bui
 ### Scripts included
 
 - `characterFrequency`: Counts how often each character classified as a letter in the Arabic script appears in the corpus.
-- `characterPairFrequency`: Counts how often pairs of letters in the Arabic script appear in the corpus.
 - `nGram`: Counts the frequency of sequences of words (n-Grams). The script outputs counts for 2, 3 and 4-grams.
 - `normalize`: Rewrites any file that is not in NFC. With `--check` it changes nothing and fails if a file is not in NFC, is not valid XML, or contains Arabic presentation forms.
 - `stringReplacer`: Replaces text with associated replacements as identifed in the [companion `replacements` file](../scripts/Sources/stringReplacer/replacements). Each line of the `replacements` file lists text to be replaced, and the replacement text, separated by a tab character. The [word breaking error check tool](../tools/wordBreakingErrorCheck.py) is used to add suggested replacements to this file.
